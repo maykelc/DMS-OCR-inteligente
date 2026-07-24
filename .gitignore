@@ -1,0 +1,6 @@
+env/
+logs/
+dist/
+build/
+templates/
+**/__pycache__/
